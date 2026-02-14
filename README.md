@@ -15,7 +15,7 @@ Simple Android app built using Kotlin and ListView.
 - ArrayAdapter
 
 ## Screenshots
-![Main Screen](screenshots/listmaking.png)
+![Main Screen](screenshorts/listmaking.png)
 
 ## Author
 Fatima Habib
